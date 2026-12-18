@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopmega | Amazing Products at Great Prices</title>
+  <meta name="description" content="Shopmega is a Nigerian online marketplace for electronics, fashion, home essentials, luxury watches and more.">
+  <meta name="theme-color" content="#0b1d3a">
+  <link rel="icon" type="image/png" href="assets/img/brand/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="home">
+  <header id="site-header"></header>
+
+  <main id="main">
+    <section class="container hero">
+      <div class="hero__text">
+        <h1 class="hero__title">Discover Amazing Products at Great Prices</h1>
+        <p class="hero__lead">Shop electronics, fashion, groceries and more in one place.</p>
+        <a class="btn hero__cta" href="store.html">Start Shopping</a>
+      </div>
+      <img class="hero__logo" src="assets/img/brand/logo-hero.webp" alt="Shopmega by Omegaboy logo" width="900" height="668" fetchpriority="high">
+    </section>
+
+    <section class="container home-section" aria-labelledby="cat-title">
+      <h2 class="section-title" id="cat-title">Shop by Category</h2>
+      <div class="pills" id="home-pills"></div>
+    </section>
+
+    <section class="container home-section" aria-labelledby="feat-title">
+      <div class="section-head">
+        <h2 class="section-title" id="feat-title">Featured Products</h2>
+        <a href="store.html">View all products &rarr;</a>
+      </div>
+      <div class="product-grid" id="featured-grid"></div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

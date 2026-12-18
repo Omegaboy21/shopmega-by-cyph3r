@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Store | Shopmega</title>
+  <meta name="description" content="Browse the Shopmega store: search, filter by category and sort electronics, fashion, home essentials, toys, cars and luxury watches.">
+  <meta name="theme-color" content="#0b1d3a">
+  <link rel="icon" type="image/png" href="assets/img/brand/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="store">
+  <header id="site-header"></header>
+
+  <main id="main" class="container">
+    <div class="trust-bar">
+      <div class="trust-bar__item">
+        <img src="assets/img/icons/safety.png" alt="" width="32" height="32">
+        <h3>Why Choose Shopmega?</h3>
+      </div>
+      <div class="trust-bar__item">
+        <img src="assets/img/icons/lock.png" alt="" width="32" height="32">
+        <h4>Secure Privacy</h4>
+      </div>
+    </div>
+
+    <h1 class="store-title">Explore The Store</h1>
+    <div class="pills" id="store-pills" role="group" aria-label="Product categories"></div>
+
+    <div class="toolbar">
+      <p class="toolbar__count" id="result-count" aria-live="polite"></p>
+      <div class="toolbar__sort">
+        <label for="sort">Sort by</label>
+        <select id="sort">
+          <option value="featured">Featured</option>
+          <option value="price-asc">Price: low to high</option>
+          <option value="price-desc">Price: high to low</option>
+          <option value="rating">Top rated</option>
+          <option value="name">Name: A to Z</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="product-grid" id="product-grid"></div>
+
+    <div class="view-cart">
+      <button type="button" class="btn" id="view-cart">View Your Cart</button>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>

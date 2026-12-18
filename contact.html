@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Shopmega</title>
+  <meta name="description" content="Contact Shopmega on WhatsApp or by email.">
+  <meta name="theme-color" content="#0b1d3a">
+  <link rel="icon" type="image/png" href="assets/img/brand/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/brand/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="contact">
+  <header id="site-header"></header>
+
+  <main id="main">
+    <div class="banner">
+      <div>
+        <h1>Welcome To Shopmega by Omegaboy</h1>
+        <h1>Thanks For Choosing Us</h1>
+      </div>
+    </div>
+
+    <h2 class="contact-title">Contact Shopmega on</h2>
+
+    <div class="contact-wrap">
+      <section class="contact-box" aria-labelledby="wa-title">
+        <h2 id="wa-title">Talk to us on WhatsApp</h2>
+        <form id="whatsapp-form" novalidate>
+          <div class="field" data-field="number">
+            <label for="wa-number">Your WhatsApp number</label>
+            <input id="wa-number" name="number" type="tel" inputmode="tel" maxlength="16" autocomplete="tel" placeholder="Input your WhatsApp number..." aria-describedby="wa-number-err">
+            <span class="field__error" id="wa-number-err"></span>
+          </div>
+          <div class="field" data-field="message">
+            <label for="wa-message">Message</label>
+            <textarea id="wa-message" name="message" placeholder="Type your message here..." aria-describedby="wa-message-err"></textarea>
+            <span class="field__error" id="wa-message-err"></span>
+          </div>
+          <button type="submit" class="btn btn--navy">Submit Message</button>
+        </form>
+      </section>
+
+      <section class="contact-box" aria-labelledby="em-title">
+        <h2 id="em-title">Send us an Email</h2>
+        <form id="email-form" novalidate>
+          <div class="field" data-field="name">
+            <label for="em-name">Your name</label>
+            <input id="em-name" name="name" type="text" autocomplete="name" placeholder="Your name" aria-describedby="em-name-err">
+            <span class="field__error" id="em-name-err"></span>
+          </div>
+          <div class="field" data-field="message">
+            <label for="em-message">Message</label>
+            <textarea id="em-message" name="message" placeholder="Type your message here..." aria-describedby="em-message-err"></textarea>
+            <span class="field__error" id="em-message-err"></span>
+          </div>
+          <button type="submit" class="btn btn--navy">Submit Message</button>
+        </form>
+      </section>
+
+      <p class="contact-info">
+        Prefer to reach us directly?
+        <a href="mailto:heisomegaboy@gmail.com">heisomegaboy@gmail.com</a>
+        <a href="tel:+2347047660582">+234 704 766 0582</a>
+      </p>
+    </div>
+  </main>
+
+  <footer id="site-footer"></footer>
+
+  <script src="js/products.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/state.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/pages.js"></script>
+</body>
+</html>
